@@ -1,0 +1,1 @@
+If an API, function, or flag is not in the codebase or docs, it does not exist — stop and ask instead of inventing it.
